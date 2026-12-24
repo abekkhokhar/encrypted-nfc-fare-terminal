@@ -12,7 +12,7 @@ pn532.SAM_configuration()
 FARE_APP = [0x01, 0x00, 0x00]
 DEFAULT_AES_KEY = bytes(16)
 # our new owned key - owned fare key
-NEW_KEY = bytes.fromhex("REPLACE_WITH_YOUR_OWN_AES128_KEY")  # "Evi!AvefrareP3K!" ish
+NEW_KEY = bytes.fromhex("REPLACE_WITH_YOUR_OWN_AES128_KEY")
 KEY_VERSION = 0x01
 
 def cmd(c, data=b""):

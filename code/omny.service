@@ -1,5 +1,5 @@
 [Unit]
-Description=Project 3 - OMNY NFC Terminal
+Description=Encrypted NFC Fare Terminal
 After=network.target
 
 [Service]
